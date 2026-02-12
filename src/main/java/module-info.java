@@ -11,4 +11,6 @@ module com.example.crud {
     exports com.example.crud;
     exports com.example.crud.controller;
     exports com.example.crud.model;
+    exports com.example.crud.dao;
+    exports com.example.crud.conexao;
 }

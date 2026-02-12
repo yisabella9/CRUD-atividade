@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefWidth="700" prefHeight="400"
+            xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="RelatorioVendaController">
+
+    <TableView fx:id="tabela"
+               layoutX="20"
+               layoutY="20"
+               prefWidth="660"
+               prefHeight="350">
+
+        <columns>
+
+            <TableColumn fx:id="colId" text="ID" prefWidth="50"/>
+            <TableColumn fx:id="colCliente" text="Cliente" prefWidth="150"/>
+            <TableColumn fx:id="colProduto" text="Produto" prefWidth="150"/>
+            <TableColumn fx:id="colQuantidade" text="Qtd" prefWidth="80"/>
+            <TableColumn fx:id="colTotal" text="Total" prefWidth="100"/>
+            <TableColumn fx:id="colData" text="Data" prefWidth="120"/>
+
+        </columns>
+
+    </TableView>
+
+</AnchorPane>
